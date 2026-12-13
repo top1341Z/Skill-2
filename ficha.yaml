@@ -1,0 +1,11 @@
+---
+name: Heitor
+age: 17
+town: Manaus
+learning_python: true
+lista_de_linguas_a_aprender:
+  - JavaScript
+  - TypeScript
+  - Java
+  - SQL
+---
